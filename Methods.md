@@ -1,4 +1,3 @@
-# Methods
 * h1(text,alight);
 * p(text,align);
 * btn(text,link,align,img,width,height);
